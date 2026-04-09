@@ -1,0 +1,54 @@
+body{
+  background-image: url('./assets/rosa.png');
+  color: white;
+   background-size: cover;
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents tiling */
+  background-attachment: fixed; /* Optional: keeps background fixed during scroll */
+  font-family: cursive;
+
+}
+
+.hero{
+  background-image: url('./assets/rato.png');
+  padding-top: 10px;
+  padding-bottom: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.features{
+  background-image: url('./assets/mulher.png');
+  border-radius: 10px;
+  padding-bottom: 30px;
+  padding-top: 15px;
+  width: 40%;
+  margin-top: 10%;
+
+
+}
+
+
+.App{
+  display: grid;
+  place-items: center;
+}
+
+button {
+  background-color: #BB68C4;
+  border-width: 0;
+  width: 100px;
+  height: 50px;
+  border-radius: 30px;
+  margin-top: 10px;
+  color: white;
+  font-size: 15px;
+
+  /* animação */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-8px); /* sobe */
+  box-shadow: 0 10px 20px rgba(82, 4, 85, 0.2); /* sombra pra dar efeito */
+}
